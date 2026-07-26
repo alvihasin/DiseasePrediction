@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🩺 Prediction Result</h1>
+    </div>
+
+    <div style="text-align:center">
+
+        <h2>Possible Disease</h2>
+
+        <h1 style="
+            color:#e74c3c;
+            margin:20px 0;">
+            {{ disease }}
+        </h1>
+
+        <a href="/"
+           style="
+           text-decoration:none;">
+            <button>
+                Predict Again
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

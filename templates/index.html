@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🩺 Disease Prediction System</h1>
+        <p>AI-Powered Health Diagnosis Assistant</p>
+    </div>
+
+    <form action="/predict" method="POST">
+
+        <div class="input-group">
+            <label>🌡 Fever</label>
+            <select name="fever">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>😷 Cough</label>
+            <select name="cough">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>🤕 Headache</label>
+            <select name="headache">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>😴 Fatigue</label>
+            <select name="fatigue">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>💪 Body Pain</label>
+            <select name="body_pain">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+        </div>
+
+        <button type="submit">
+            Predict Disease
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
